@@ -49,8 +49,6 @@ python matrix_calculator.py
 
 ![Output](image.png)
 
-```
-
 
 ## Project Structure
 
